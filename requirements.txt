@@ -1,0 +1,12 @@
+# Dépendances Python pour ClickStream Analyzer
+
+# Kafka Producer
+kafka-python>=2.0.2
+
+# Spark (si exécution locale, sinon géré par Docker)
+# pyspark==3.4.1
+
+# Utilitaires
+python-dateutil>=2.8.2
+six>=1.16.0
+
